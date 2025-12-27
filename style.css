@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    height: 100vh;
+    background: #ffffff;
+  }
+  
+  .page {
+    display: flex;
+    height: 100vh;
+  }
+  
+  .form-side {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .form-box {
+    width: 360px;
+  }
+  
+  h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  
+  .desc {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #6b7280;
+    margin-bottom: 28px;
+  }
+  
+  label {
+    font-size: 13px;
+    color: #111827;
+    margin-bottom: 6px;
+    display: block;
+  }
+  
+  input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+    margin-bottom: 20px;
+    font-size: 14px;
+  }
+  
+  input::placeholder {
+    color: #9ca3af;
+  }
+  
+  .forgot {
+    display: block;
+    text-align: right;
+    font-size: 12px;
+    color: #2563eb;
+    margin-bottom: 22px;
+    text-decoration: none;
+  }
+  
+  .primary-btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    background: #0f2537;
+    color: #fff;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  
+  .or {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 24px 0;
+  }
+  
+  .or span {
+    flex: 1;
+    height: 1px;
+    background: #e5e7eb;
+  }
+  
+  .or p {
+    font-size: 12px;
+    color: #6b7280;
+  }
+  
+  .social {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: #f9fafb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 12px;
+  }
+  
+  .social img {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .signup {
+    font-size: 13px;
+    text-align: center;
+    margin-top: 18px;
+  }
+  
+  .signup a {
+    color: #2563eb;
+    text-decoration: none;
+  }
+  
+  footer {
+    margin-top: 40px;
+    font-size: 11px;
+    color: #9ca3af;
+    text-align: center;
+  }
+  
+  .image-side {
+    width: 45%;
+    padding: 40px;
+  }
+  
+  .image-side img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+  }
+  
